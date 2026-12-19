@@ -14,7 +14,8 @@ Este repositório tem **apenas os arquivos para baixar**. O código-fonte não f
 
 ## Atualizar
 
-No próprio app: **Mais → Atualizações → Verificar atualizações**.
+No próprio app: **Mais → Atualizações → Verificar atualizações**. Se houver versão nova, toque em
+**Atualizar agora**: o app baixa, confere e abre o instalador do Android. Seus dados não são alterados.
 
 ## Conferir o arquivo (opcional)
 
