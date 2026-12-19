@@ -4,6 +4,9 @@ O **Ábaco** é um controle financeiro pessoal: entradas, saídas, saldo, vales,
 de compras. **Tudo fica só no seu celular**: não tem login, não usa nuvem e não envia seus dados
 para a internet. Se quiser, ele sincroniza com o Ábaco do PC pelo Wi-Fi de casa.
 
+A única exceção é o botão **QR code da nota fiscal**: ele abre a página da nota no site da SEFAZ
+(e, se a SEFAZ pedir, a verificação da Cloudflare). Seus dados financeiros não são enviados.
+
 Este repositório tem **apenas os arquivos para baixar**. O código-fonte não fica aqui.
 
 ## Baixar e instalar
